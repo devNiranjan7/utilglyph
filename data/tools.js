@@ -1,4 +1,4 @@
-import { LockKeyhole, FileText, Calculator, Clock } from "lucide-react";
+import { LockKeyhole, FileText, Calculator, Clock, QrCode } from "lucide-react";
 
 export const tools = [
     {
@@ -38,6 +38,15 @@ export const tools = [
         icon: Clock,
         href: "/tools/digital-clock",
         accent: "raspberry",
+    },
+    {
+        id: "qrcode-generator",
+        name: "QR Code Generator",
+        description: "Create and download QR codes for links and text.",
+        category: "Developer",
+        icon: QrCode,
+        href: "/tools/qrcode-generator",
+        accent: "teal",
     },
 ];
 
