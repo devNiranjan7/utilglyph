@@ -56,6 +56,11 @@ body {
     box-shadow: none !important;
 }
 
+.search-bar:focus-within {
+    outline: 2px solid var(--raspberry);
+    outline-offset: 2px;
+}
+
 .skip-link {
     position: fixed;
     top: 0.75rem;

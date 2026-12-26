@@ -4,7 +4,7 @@ import { Search, X } from "lucide-react";
 
 export default function SearchBar({ search, setSearch }) {
     return (
-        <div className="mx-auto mt-8 flex w-full max-w-2xl items-center gap-3 rounded-xl border border-(--border) bg-(--surface) px-4 py-3 transition-colors">
+        <div className="search-bar mx-auto mt-8 flex w-full max-w-2xl items-center gap-3 rounded-xl border border-(--border) bg-(--surface) px-4 py-3">
             <Search size={20} className="shrink-0 text-(--dust-grey)" />
             <label htmlFor="tool-search" className="sr-only">
                 Search tools
