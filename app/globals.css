@@ -49,6 +49,13 @@ body {
     outline-offset: 3px;
 }
 
+.search-input,
+.search-input:focus,
+.search-input:focus-visible {
+    outline: none !important;
+    box-shadow: none !important;
+}
+
 .skip-link {
     position: fixed;
     top: 0.75rem;
